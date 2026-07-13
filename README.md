@@ -1,3 +1,14 @@
+<div align="center">
+
+![Cursorly banner](.github/banner.svg)
+
+![React](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white&style=flat-square)
+![Vite](https://img.shields.io/badge/Vite-Bundler-646cff?logo=vite&logoColor=white&style=flat-square)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-Animations-ff6fa5?logo=framer&logoColor=white&style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-4fe3c1?style=flat-square)
+
+</div>
+
 # Cursorly — Animated Cursor Kit (React + Vite)
 
 Ek chhota React mini-project jisme website ke liye **5 alag animated custom
@@ -13,6 +24,18 @@ cursors** bane hain, sab ek hi live demo page par dikhte hain:
 
 Sab kuch `framer-motion` ke spring animations se bana hai, koi heavy library
 nahi.
+
+## Preview
+
+<div align="center">
+  <img src=".github/screenshot-hero.png" alt="Hero section with the cursor mode switcher" width="90%" />
+  <br /><br />
+  <img src=".github/screenshot-gallery.png" alt="Gallery section showing the text cursor style" width="90%" />
+</div>
+
+> *(Screenshots apne local `npm run dev` se le kar `.github/` folder me daal
+> do — file names upar wale jaisi hi rakhna, ya README me path update kar
+> lena.)*
 
 ## Project structure
 
